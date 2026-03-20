@@ -1,0 +1,18 @@
+node_modules/
+.pnp
+.pnp.js
+
+
+dist/
+build/
+.env
+
+auth/
+
+# prisma/migrations/
+
+pnpm-debug.log*
+*.log
+
+# TypeScript
+tsconfig.tsbuildinfo

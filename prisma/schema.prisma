@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Session {
+  pkId      Int    @id @default(autoincrement())
+  sessionId String
+  id        String
+  data      String @db.Text
+
+  @@unique([sessionId, id])
+  @@index([sessionId])
+}
